@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+.zaarvy/remi.db
+.zaarvy/config.json
+
+# Internal planning/launch/handoff docs & draft assets (kept local)
+ARCHITECTURE_AND_USP.md
+DEVELOPMENT_PLAN.md
+zaarvy_mcp_server_blueprint.md
+FEATURES_AND_LAUNCH.md
+ZAARVY_MCP_WEBSITE_DOCS.md
+ZAARVY_LANDING_HANDOFF_PROMPT.md
+zaarvy_mcp_logo_b.png
+Frame 1597884172.png
